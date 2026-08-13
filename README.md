@@ -1,5 +1,9 @@
 # 2026 Enterprise AI Data Annotation Operations Benchmark
 
+**DOI:** https://doi.org/10.5281/zenodo.21915214
+
+## An Operational Framework for Quality, Human Review, Governance and Production Readiness
+
 ### An Operational Framework for Quality, Human Review, Governance and Production Readiness
 
 **Last Updated:** August 2026
